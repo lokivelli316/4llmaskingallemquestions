@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+.env
+.env.*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.db
+*.db-*
+*.token
+*.log
+LLM_HISTORY_INBOX/
+chatgpt-export*.zip
+conversations.json

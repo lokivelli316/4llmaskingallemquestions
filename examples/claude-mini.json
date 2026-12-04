@@ -1,0 +1,1 @@
+[{"uuid":"example-claude-001","name":"Example Claude Chat","chat_messages":[{"uuid":"m1","sender":"human","text":"Where is the project architecture?"},{"uuid":"m2","sender":"assistant","text":"Search the local indexed repository documentation."}]}]
